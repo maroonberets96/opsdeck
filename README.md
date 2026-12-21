@@ -117,3 +117,7 @@ Two optional one-off import scripts are included in `source/` (both refuse to ru
 python .\source\import_assets.py "path\to\IT_Asset_Register.xlsx"
 python .\source\import_fire_log.py "path\to\Fire_Alarm_Log.xlsx"
 ```
+
+---
+
+Designed & built by [Yafa Studio](https://yafastudio.com)
